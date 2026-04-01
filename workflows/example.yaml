@@ -1,0 +1,19 @@
+name: example-workflow
+description: Example workflow demonstrating basic functionality
+agents:
+  - type: coder
+    task: Implement feature
+    config:
+      language: typescript
+  - type: tester
+    task: Run tests
+    config:
+      framework: vitest
+  - type: documenter
+    task: Generate documentation
+  - type: mcp_index
+    task: Index project
+  - type: git_push
+    task: Push changes
+    config:
+      branch: main

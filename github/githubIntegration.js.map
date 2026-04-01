@@ -1,0 +1,1 @@
+{"version":3,"file":"githubIntegration.js","sourceRoot":"","sources":["../src/github/githubIntegration.ts"],"names":[],"mappings":";AAAA;;;GAGG;;;AAEH,8CAA2C;AAE3C,MAAa,iBAAiB;IAC1B;QACI,eAAM,CAAC,IAAI,CAAC,+BAA+B,CAAC,CAAC;IACjD,CAAC;IAED,KAAK,CAAC,OAAO,CAAC,KAAa;QACvB,eAAM,CAAC,IAAI,CAAC,yBAAyB,CAAC,CAAC;IAC3C,CAAC;CACJ;AARD,8CAQC"}

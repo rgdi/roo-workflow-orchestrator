@@ -1,0 +1,60 @@
+{
+  "name": "roo-workflow-orchestrator",
+  "displayName": "Roo Workflow Orchestrator",
+  "description": "VS Code Extension for workflow orchestration with agent-based automation",
+  "version": "1.0.0",
+  "publisher": "rooveterinaryinc",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Other",
+    "Developer Tools"
+  ],
+  "activationEvents": [
+    "onCommand:roo-workflow-orchestrator.start",
+    "onCommand:roo-workflow-orchestrator.runWorkflow",
+    "onView:roo-workflow-orchestrator.sidebar"
+  ],
+  "main": "./extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "roo-workflow-orchestrator.start",
+        "title": "Start Workflow Orchestrator"
+      },
+      {
+        "command": "roo-workflow-orchestrator.runWorkflow",
+        "title": "Run Workflow"
+      },
+      {
+        "command": "roo-workflow-orchestrator.stop",
+        "title": "Stop Workflow"
+      }
+    ],
+    "views": {
+      "rooWorkflowOrchestratorSidebar": [
+        {
+          "id": "roo-workflow-orchestrator.sidebar",
+          "name": "Workflow Orchestrator"
+        }
+      ]
+    }
+  },
+  "scripts": {
+    "vscode:prepublish": "tsc -p ./",
+    "compile": "tsc -p ./",
+    "watch": "tsc -p ./ --watch",
+    "test": "echo 'No tests configured'"
+  },
+  "dependencies": {
+    "yaml": "^2.3.0",
+    "simple-git": "^3.22.0",
+    "@octokit/rest": "^20.0.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.0",
+    "@types/node": "^20.0.0",
+    "@types/vscode": "^1.80.0"
+  }
+}

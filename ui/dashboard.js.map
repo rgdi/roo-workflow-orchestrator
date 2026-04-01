@@ -1,0 +1,1 @@
+{"version":3,"file":"dashboard.js","sourceRoot":"","sources":["../src/ui/dashboard.ts"],"names":[],"mappings":";AAAA;;;GAGG;;;AAEH,8CAA2C;AAE3C,MAAa,SAAS;IAClB;QACI,eAAM,CAAC,IAAI,CAAC,uBAAuB,CAAC,CAAC;IACzC,CAAC;IAED,KAAK,CAAC,MAAM;QACR,eAAM,CAAC,IAAI,CAAC,qBAAqB,CAAC,CAAC;IACvC,CAAC;CACJ;AARD,8BAQC"}

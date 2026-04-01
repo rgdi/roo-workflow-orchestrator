@@ -1,0 +1,1 @@
+{"version":3,"file":"branch.js","sourceRoot":"","sources":["../src/git/branch.ts"],"names":[],"mappings":";AAAA;;;GAGG;;;AAEH,8CAA2C;AAE3C,MAAa,SAAS;IAClB;QACI,eAAM,CAAC,IAAI,CAAC,uBAAuB,CAAC,CAAC;IACzC,CAAC;IAED,KAAK,CAAC,MAAM,CAAC,UAAkB;QAC3B,eAAM,CAAC,IAAI,CAAC,oBAAoB,UAAU,EAAE,CAAC,CAAC;IAClD,CAAC;CACJ;AARD,8BAQC"}
